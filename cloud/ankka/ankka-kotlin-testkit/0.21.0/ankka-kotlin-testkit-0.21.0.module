@@ -1,0 +1,150 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "cloud.ankka",
+    "module": "ankka-kotlin-testkit",
+    "version": "0.21.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.ankka",
+          "module": "ankka-kotlin",
+          "version": {
+            "requires": "0.21.0"
+          }
+        },
+        {
+          "group": "cloud.ankka",
+          "module": "ankka-java-testkit",
+          "version": {
+            "requires": "0.21.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ankka-kotlin-testkit-0.21.0.jar",
+          "url": "ankka-kotlin-testkit-0.21.0.jar",
+          "size": 6525,
+          "sha512": "c4295806b6b46bc945d93bee5cedf200b75941029fb226731e99e49b472daf052b5b23f161d7ec1d3950efc99b7651f5b3ae4014d083073cb69c1429561cf661",
+          "sha256": "ad2a3f0dd6822dee4f3ec9f590db29be487750f872893a490cd3a7bed1c82a74",
+          "sha1": "9c388012af4f6ef71d782a23bf52b26956f91e45",
+          "md5": "9f826f0713a2b9404298470ebcbb5c54"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 21,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "cloud.ankka",
+          "module": "ankka-kotlin",
+          "version": {
+            "requires": "0.21.0"
+          }
+        },
+        {
+          "group": "cloud.ankka",
+          "module": "ankka-java-testkit",
+          "version": {
+            "requires": "0.21.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "ankka-kotlin-testkit-0.21.0.jar",
+          "url": "ankka-kotlin-testkit-0.21.0.jar",
+          "size": 6525,
+          "sha512": "c4295806b6b46bc945d93bee5cedf200b75941029fb226731e99e49b472daf052b5b23f161d7ec1d3950efc99b7651f5b3ae4014d083073cb69c1429561cf661",
+          "sha256": "ad2a3f0dd6822dee4f3ec9f590db29be487750f872893a490cd3a7bed1c82a74",
+          "sha1": "9c388012af4f6ef71d782a23bf52b26956f91e45",
+          "md5": "9f826f0713a2b9404298470ebcbb5c54"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ankka-kotlin-testkit-0.21.0-sources.jar",
+          "url": "ankka-kotlin-testkit-0.21.0-sources.jar",
+          "size": 1946,
+          "sha512": "1795701abe6965cd81eb9e56a822a27396db88a762db25573db30328ccf275a6a00c408520b415537d600a9500e9b36c40aa850a3cd9a5a545354cfef8957b0e",
+          "sha256": "7f51024cb3a04a2d67592a8225f7376bfef4460e363e61934ebdaa60fc7ed676",
+          "sha1": "829f876ab3a66847a94a3f0cca8f915d228774b0",
+          "md5": "5b48b04c88dfaa25e86641c9300a5c02"
+        }
+      ]
+    },
+    {
+      "name": "javadocElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "javadoc",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "ankka-kotlin-testkit-0.21.0-javadoc.jar",
+          "url": "ankka-kotlin-testkit-0.21.0-javadoc.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
