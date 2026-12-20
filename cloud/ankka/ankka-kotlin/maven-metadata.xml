@@ -3,11 +3,12 @@
   <groupId>cloud.ankka</groupId>
   <artifactId>ankka-kotlin</artifactId>
   <versioning>
-    <latest>0.21.0</latest>
-    <release>0.21.0</release>
+    <latest>0.22.0</latest>
+    <release>0.22.0</release>
     <versions>
       <version>0.21.0</version>
+      <version>0.22.0</version>
     </versions>
-    <lastUpdated>20261217080405</lastUpdated>
+    <lastUpdated>20261220120945</lastUpdated>
   </versioning>
 </metadata>
